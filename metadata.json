@@ -1,0 +1,57 @@
+{
+  "projectType": "custom",
+  "schema": {
+    "primaryField": "plant_name",
+    "fields": [
+      {
+        "key": "plant_name",
+        "label": "Plant Name",
+        "type": "string",
+        "required": true
+      },
+      {
+        "key": "species",
+        "label": "Species",
+        "type": "string",
+        "listDisplay": true
+      },
+      {
+        "key": "location",
+        "label": "Location",
+        "type": "enum",
+        "options": ["Indoor", "Outdoor", "Balcony", "Garden", "Greenhouse"],
+        "listDisplay": true,
+        "sortable": true
+      },
+      {
+        "key": "watering_frequency",
+        "label": "Watering Frequency",
+        "type": "enum",
+        "options": ["Daily", "Every 2-3 Days", "Weekly", "Bi-Weekly", "Monthly"],
+        "listDisplay": true
+      },
+      {
+        "key": "last_watered",
+        "label": "Last Watered",
+        "type": "date",
+        "sortable": true
+      },
+      {
+        "key": "watered",
+        "label": "Watered Today",
+        "type": "checked"
+      },
+      {
+        "key": "sunlight",
+        "label": "Sunlight Needs",
+        "type": "enum",
+        "options": ["Full Sun", "Partial Sun", "Shade", "Indirect Light"]
+      },
+      {
+        "key": "notes",
+        "label": "Notes",
+        "type": "text"
+      }
+    ]
+  }
+}
